@@ -86,12 +86,13 @@ def main():
             currz *= -1
             neg = True
 
-        index = np.argmax(z_values < currz)
-        z_values[index]
+        # First value below currz (the table is descending), as upper_bound in C
+        below = z_values < currz
+        index = int(np.argmax(below)) if below.any() else len(z_values)
 
         if index >= 24999:
             pscore = 0.5
-        if index <= 0:
+        elif index <= 0:
             pscore = 0.0
         else:
             pscore = index - (currz - z_values[index]) / (
@@ -116,7 +117,8 @@ def main():
             padj = 0
 
         pmin = int(math.floor(padj))
-        pmax = int(math.ceil(padj))
+        # padj can reach 25000, one past the table (out of bounds in the C code)
+        pmax = min(int(math.ceil(padj)), len(z_values) - 1)
         fac = padj - pmin
         znorm = fac * z_values[pmin] + (1 - fac) * z_values[pmax]
 
