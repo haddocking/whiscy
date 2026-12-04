@@ -6,8 +6,9 @@ Releases are tagged in git and published as Docker images at
 
 ## Unreleased
 
-- Report: a score cutoff slider that updates the cutoff selection live (residue lists, table, 3D view),
-  and a plot of the scores along the sequence (#75)
+- Report: a score cutoff slider that updates the cutoff selection live
+  (residue lists, table, 3D view), and a plot of the scores along the
+  sequence (#75)
 
 - Fix conservation scores far out of range (up to ~1000) for gappy or sparse
   alignments: residues without homologs no longer shift the average, and

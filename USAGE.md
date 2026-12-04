@@ -272,5 +272,5 @@ report shows the structure colored by WHISCY score and by the active and
 passive residues of each selection, the residue lists, a plot of the scores
 along the sequence, and the table of scores. A slider changes the score
 cutoff and updates that selection live (lists, plot, table and 3D view); the
-files written stay at 0.18. It loads the files of the directory, so open it through a web server,
-e.g. `python -m http.server`, then <http://localhost:8000/report.html>.
+files written stay at 0.18. It loads the files of the directory, so open it
+through a web server, e.g. `python -m http.server`, then <http://localhost:8000/report.html>.
