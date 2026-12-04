@@ -149,7 +149,7 @@ def pam_calc_similarity(pos, seqnr, seq, dis):
             nextnr = n
             nextdist = dis[n].dist
             break
-    if n == seqnr:
+    else:
         return 0, distances, scores
 
     sim = 0.0
@@ -169,7 +169,7 @@ def pam_calc_similarity(pos, seqnr, seq, dis):
                 nextnr = n
                 nextdist = dis[n].dist
                 break
-        if n == (seqnr - 1):
+        else:
             break
         if isclose(currdist, lastdist):
             continue

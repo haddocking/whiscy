@@ -6,6 +6,11 @@ Releases are tagged in git and published as Docker images at
 
 ## Unreleased
 
+- Fix conservation scores far out of range (up to ~1000) for gappy or sparse
+  alignments: residues without homologs no longer shift the average, and
+  `pam_calc` now matches the original C code, so all scores change slightly
+  (#74, closes #67)
+
 - An empty `.lac` file (no partly buried residue, as in extended or
   disordered chains) no longer stops `whiscy` with `No surface residues`:
   it warns and writes an empty `.lcons`, and smoothing then uses only the
