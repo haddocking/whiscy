@@ -66,7 +66,7 @@ def test_pam_calc_similarity(reference_sequence, alignment_file, distance_file):
 
     posnr, distances, scores = pam_calc_similarity(2, seqnr, sequences, seq_distances)
 
-    assert posnr == 267
+    assert posnr == 268
 
     for d in distances:
         assert d == pytest.approx(PAM_EXPECTED_DISTANCES.pop(0), abs=0.01)

@@ -106,7 +106,6 @@ def main():
     totlist = []
     for n in range(len(converted_surface)):
         r = Residue(converted_surface[n], -1000.0)
-        totlist.append(r)
         if r.nr > seqlen or r.nr < 1:
             logger.error("Surface residue out of range")
             sys.exit(1)
@@ -117,6 +116,7 @@ def main():
             continue
         realsum += 1
         r.score = scores[posnr - 1]
+        totlist.append(r)
 
     if realsum == 0:
         logger.error("No sequence information for any surface residues")
