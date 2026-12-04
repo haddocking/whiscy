@@ -2,7 +2,7 @@
   "kind": "multiple",
   "metadata": {
     "description": "WHISCY prediction",
-    "timestamp": "2026-11-04T14:23:03.821026+00:00",
+    "timestamp": "2026-12-04T14:21:27.546011+00:00",
     "version": "1.8"
   },
   "snapshots": [
@@ -70,7 +70,7 @@
                                       "auth_seq_id": 41
                                     }
                                   ],
-                                  "color": "#db7362"
+                                  "color": "#db7564"
                                 }
                               },
                               {
@@ -81,29 +81,7 @@
                                       "auth_seq_id": 73
                                     }
                                   ],
-                                  "color": "#dd7c6d"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 191
-                                    }
-                                  ],
-                                  "color": "#e5988c"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 40
-                                    }
-                                  ],
-                                  "color": "#e5998d"
+                                  "color": "#de7e6e"
                                 }
                               },
                               {
@@ -114,7 +92,40 @@
                                       "auth_seq_id": 94
                                     }
                                   ],
-                                  "color": "#e69e92"
+                                  "color": "#e39386"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 191
+                                    }
+                                  ],
+                                  "color": "#e5998d"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 40
+                                    }
+                                  ],
+                                  "color": "#e59a8e"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 78
+                                    }
+                                  ],
+                                  "color": "#e7a195"
                                 }
                               },
                               {
@@ -125,18 +136,7 @@
                                       "auth_seq_id": 57
                                     }
                                   ],
-                                  "color": "#eaaca2"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 75
-                                    }
-                                  ],
-                                  "color": "#ebb0a7"
+                                  "color": "#e8a499"
                                 }
                               },
                               {
@@ -158,18 +158,7 @@
                                       "auth_seq_id": 82
                                     }
                                   ],
-                                  "color": "#edbbb3"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 78
-                                    }
-                                  ],
-                                  "color": "#eebfb7"
+                                  "color": "#eebdb5"
                                 }
                               },
                               {
@@ -180,29 +169,7 @@
                                       "auth_seq_id": 195
                                     }
                                   ],
-                                  "color": "#efc0b8"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 99
-                                    }
-                                  ],
-                                  "color": "#f1c7c1"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 17
-                                    }
-                                  ],
-                                  "color": "#f1c8c2"
+                                  "color": "#eebeb6"
                                 }
                               },
                               {
@@ -213,7 +180,18 @@
                                       "auth_seq_id": 95
                                     }
                                   ],
-                                  "color": "#f3d1cc"
+                                  "color": "#f0c6c0"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 17
+                                    }
+                                  ],
+                                  "color": "#f1c8c1"
                                 }
                               },
                               {
@@ -224,7 +202,7 @@
                                       "auth_seq_id": 214
                                     }
                                   ],
-                                  "color": "#f4d5d0"
+                                  "color": "#f2cdc7"
                                 }
                               },
                               {
@@ -235,7 +213,18 @@
                                       "auth_seq_id": 193
                                     }
                                   ],
-                                  "color": "#f4d5d0"
+                                  "color": "#f2cdc7"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 75
+                                    }
+                                  ],
+                                  "color": "#f3d0ca"
                                 }
                               },
                               {
@@ -246,73 +235,7 @@
                                       "auth_seq_id": 18
                                     }
                                   ],
-                                  "color": "#f5d8d3"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 176
-                                    }
-                                  ],
-                                  "color": "#f6ddd9"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 72
-                                    }
-                                  ],
-                                  "color": "#f7e1de"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 66
-                                    }
-                                  ],
-                                  "color": "#f8e4e1"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 92
-                                    }
-                                  ],
-                                  "color": "#f8e4e1"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 38
-                                    }
-                                  ],
-                                  "color": "#f8e6e2"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 20
-                                    }
-                                  ],
-                                  "color": "#f9e7e4"
+                                  "color": "#f4d5d1"
                                 }
                               },
                               {
@@ -323,7 +246,7 @@
                                       "auth_seq_id": 128
                                     }
                                   ],
-                                  "color": "#f9e8e5"
+                                  "color": "#f5d7d2"
                                 }
                               },
                               {
@@ -331,10 +254,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 96
+                                      "auth_seq_id": 99
                                     }
                                   ],
-                                  "color": "#f9e8e5"
+                                  "color": "#f5d9d5"
                                 }
                               },
                               {
@@ -342,10 +265,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 144
+                                      "auth_seq_id": 176
                                     }
                                   ],
-                                  "color": "#faeeeb"
+                                  "color": "#f6dbd6"
                                 }
                               },
                               {
@@ -353,10 +276,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 76
+                                      "auth_seq_id": 38
                                     }
                                   ],
-                                  "color": "#fcf2f0"
+                                  "color": "#f7dfdb"
                                 }
                               },
                               {
@@ -364,98 +287,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 216
+                                      "auth_seq_id": 92
                                     }
                                   ],
-                                  "color": "#fcf4f3"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 97
-                                    }
-                                  ],
-                                  "color": "#fdf6f5"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 81
-                                    }
-                                  ],
-                                  "color": "#fdf7f6"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 47
-                                    }
-                                  ],
-                                  "color": "#fdf8f7"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 177
-                                    }
-                                  ],
-                                  "color": "#fdf9f8"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 179
-                                    }
-                                  ],
-                                  "color": "#fdf9f8"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 98
-                                    }
-                                  ],
-                                  "color": "#fef9f9"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 80
-                                    }
-                                  ],
-                                  "color": "#fef9f9"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 219
-                                    }
-                                  ],
-                                  "color": "#fefaf9"
+                                  "color": "#f7e1dd"
                                 }
                               },
                               {
@@ -466,7 +301,7 @@
                                       "auth_seq_id": 77
                                     }
                                   ],
-                                  "color": "#fefcfc"
+                                  "color": "#f8e3e0"
                                 }
                               },
                               {
@@ -474,10 +309,109 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 232
+                                      "auth_seq_id": 80
                                     }
                                   ],
-                                  "color": "#ffffff"
+                                  "color": "#f8e5e2"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 66
+                                    }
+                                  ],
+                                  "color": "#f8e5e2"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 72
+                                    }
+                                  ],
+                                  "color": "#f9e6e3"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 76
+                                    }
+                                  ],
+                                  "color": "#f9e9e6"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 216
+                                    }
+                                  ],
+                                  "color": "#faecea"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 98
+                                    }
+                                  ],
+                                  "color": "#faedeb"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 20
+                                    }
+                                  ],
+                                  "color": "#faedeb"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 144
+                                    }
+                                  ],
+                                  "color": "#fbf1ef"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 179
+                                    }
+                                  ],
+                                  "color": "#fbf1ef"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 97
+                                    }
+                                  ],
+                                  "color": "#fcf3f1"
                                 }
                               },
                               {
@@ -488,7 +422,7 @@
                                       "auth_seq_id": 215
                                     }
                                   ],
-                                  "color": "#feffff"
+                                  "color": "#fcf4f2"
                                 }
                               },
                               {
@@ -496,10 +430,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 152
+                                      "auth_seq_id": 96
                                     }
                                   ],
-                                  "color": "#fdfefe"
+                                  "color": "#fcf4f3"
                                 }
                               },
                               {
@@ -507,7 +441,51 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 89
+                                      "auth_seq_id": 219
+                                    }
+                                  ],
+                                  "color": "#fdf6f5"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 232
+                                    }
+                                  ],
+                                  "color": "#fdf7f6"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 81
+                                    }
+                                  ],
+                                  "color": "#fef9f9"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 47
+                                    }
+                                  ],
+                                  "color": "#ffffff"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 153
                                     }
                                   ],
                                   "color": "#fcfdfe"
@@ -521,51 +499,7 @@
                                       "auth_seq_id": 19
                                     }
                                   ],
-                                  "color": "#fbfcfe"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 59
-                                    }
-                                  ],
-                                  "color": "#fafcfd"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 123
-                                    }
-                                  ],
-                                  "color": "#f8fbfd"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 151
-                                    }
-                                  ],
-                                  "color": "#f5f9fc"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 74
-                                    }
-                                  ],
-                                  "color": "#f1f7fa"
+                                  "color": "#fcfdfe"
                                 }
                               },
                               {
@@ -576,62 +510,7 @@
                                       "auth_seq_id": 161
                                     }
                                   ],
-                                  "color": "#f0f6fa"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 22
-                                    }
-                                  ],
-                                  "color": "#eff6fa"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 163
-                                    }
-                                  ],
-                                  "color": "#eff6fa"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 64
-                                    }
-                                  ],
-                                  "color": "#eef5fa"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 137
-                                    }
-                                  ],
-                                  "color": "#ecf4f9"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 242
-                                    }
-                                  ],
-                                  "color": "#eaf3f8"
+                                  "color": "#fbfdfe"
                                 }
                               },
                               {
@@ -642,7 +521,7 @@
                                       "auth_seq_id": 134
                                     }
                                   ],
-                                  "color": "#e9f2f8"
+                                  "color": "#fafcfd"
                                 }
                               },
                               {
@@ -650,10 +529,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 174
+                                      "auth_seq_id": 177
                                     }
                                   ],
-                                  "color": "#e9f2f8"
+                                  "color": "#f9fbfd"
                                 }
                               },
                               {
@@ -661,10 +540,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 153
+                                      "auth_seq_id": 89
                                     }
                                   ],
-                                  "color": "#e7f1f7"
+                                  "color": "#f8fbfd"
                                 }
                               },
                               {
@@ -672,10 +551,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 100
+                                      "auth_seq_id": 163
                                     }
                                   ],
-                                  "color": "#e7f1f7"
+                                  "color": "#f4f9fc"
                                 }
                               },
                               {
@@ -683,10 +562,21 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 233
+                                      "auth_seq_id": 123
                                     }
                                   ],
-                                  "color": "#e6f1f7"
+                                  "color": "#f4f9fc"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 59
+                                    }
+                                  ],
+                                  "color": "#f4f9fc"
                                 }
                               },
                               {
@@ -697,7 +587,7 @@
                                       "auth_seq_id": 133
                                     }
                                   ],
-                                  "color": "#e5f0f7"
+                                  "color": "#f3f8fb"
                                 }
                               },
                               {
@@ -705,10 +595,43 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 70
+                                      "auth_seq_id": 74
                                     }
                                   ],
-                                  "color": "#e4f0f6"
+                                  "color": "#f3f8fb"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 242
+                                    }
+                                  ],
+                                  "color": "#f2f7fb"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 174
+                                    }
+                                  ],
+                                  "color": "#eef5fa"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 151
+                                    }
+                                  ],
+                                  "color": "#eef5fa"
                                 }
                               },
                               {
@@ -719,7 +642,7 @@
                                       "auth_seq_id": 173
                                     }
                                   ],
-                                  "color": "#e4eff6"
+                                  "color": "#edf5f9"
                                 }
                               },
                               {
@@ -727,10 +650,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 115
+                                      "auth_seq_id": 70
                                     }
                                   ],
-                                  "color": "#e3eff6"
+                                  "color": "#edf4f9"
                                 }
                               },
                               {
@@ -738,10 +661,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 37
+                                      "auth_seq_id": 22
                                     }
                                   ],
-                                  "color": "#e0edf5"
+                                  "color": "#ecf4f9"
                                 }
                               },
                               {
@@ -749,7 +672,51 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 28
+                                      "auth_seq_id": 152
+                                    }
+                                  ],
+                                  "color": "#ecf4f9"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 100
+                                    }
+                                  ],
+                                  "color": "#e9f3f8"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 233
+                                    }
+                                  ],
+                                  "color": "#e7f1f7"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 64
+                                    }
+                                  ],
+                                  "color": "#e2eff6"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 137
                                     }
                                   ],
                                   "color": "#dfedf5"
@@ -760,43 +727,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 235
+                                      "auth_seq_id": 37
                                     }
                                   ],
-                                  "color": "#daeaf3"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 156
-                                    }
-                                  ],
-                                  "color": "#daeaf3"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 114
-                                    }
-                                  ],
-                                  "color": "#d8e9f3"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 79
-                                    }
-                                  ],
-                                  "color": "#d8e9f3"
+                                  "color": "#deecf5"
                                 }
                               },
                               {
@@ -807,18 +741,7 @@
                                       "auth_seq_id": 93
                                     }
                                   ],
-                                  "color": "#d8e8f2"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 90
-                                    }
-                                  ],
-                                  "color": "#d5e7f2"
+                                  "color": "#ddebf4"
                                 }
                               },
                               {
@@ -829,7 +752,106 @@
                                       "auth_seq_id": 237
                                     }
                                   ],
+                                  "color": "#ddebf4"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 28
+                                    }
+                                  ],
+                                  "color": "#dcebf4"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 114
+                                    }
+                                  ],
+                                  "color": "#dbeaf3"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 156
+                                    }
+                                  ],
+                                  "color": "#dbeaf3"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 184
+                                    }
+                                  ],
+                                  "color": "#daeaf3"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 230
+                                    }
+                                  ],
+                                  "color": "#daeaf3"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 79
+                                    }
+                                  ],
+                                  "color": "#daeaf3"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 90
+                                    }
+                                  ],
+                                  "color": "#d6e7f2"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 154
+                                    }
+                                  ],
                                   "color": "#d5e7f2"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 187
+                                    }
+                                  ],
+                                  "color": "#d3e6f1"
                                 }
                               },
                               {
@@ -848,175 +870,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 184
+                                      "auth_seq_id": 115
                                     }
                                   ],
-                                  "color": "#d1e4f0"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 154
-                                    }
-                                  ],
-                                  "color": "#d0e4f0"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 230
-                                    }
-                                  ],
-                                  "color": "#cae0ee"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 187
-                                    }
-                                  ],
-                                  "color": "#c9e0ee"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 148
-                                    }
-                                  ],
-                                  "color": "#c9e0ee"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 127
-                                    }
-                                  ],
-                                  "color": "#c8e0ee"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 145
-                                    }
-                                  ],
-                                  "color": "#c8dfed"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 178
-                                    }
-                                  ],
-                                  "color": "#c7dfed"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 146
-                                    }
-                                  ],
-                                  "color": "#c6deed"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 188
-                                    }
-                                  ],
-                                  "color": "#c6deed"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 25
-                                    }
-                                  ],
-                                  "color": "#c4ddec"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 159
-                                    }
-                                  ],
-                                  "color": "#c3ddec"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 117
-                                    }
-                                  ],
-                                  "color": "#c1dceb"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 164
-                                    }
-                                  ],
-                                  "color": "#c0dbeb"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 204
-                                    }
-                                  ],
-                                  "color": "#bdd9ea"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 217
-                                    }
-                                  ],
-                                  "color": "#bdd9ea"
+                                  "color": "#d2e5f1"
                                 }
                               },
                               {
@@ -1027,7 +884,7 @@
                                       "auth_seq_id": 129
                                     }
                                   ],
-                                  "color": "#bcd9ea"
+                                  "color": "#d1e5f0"
                                 }
                               },
                               {
@@ -1035,10 +892,76 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 245
+                                      "auth_seq_id": 235
                                     }
                                   ],
-                                  "color": "#bad8e9"
+                                  "color": "#cfe4f0"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 188
+                                    }
+                                  ],
+                                  "color": "#cfe3f0"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 145
+                                    }
+                                  ],
+                                  "color": "#cae1ee"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 146
+                                    }
+                                  ],
+                                  "color": "#cae1ee"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 217
+                                    }
+                                  ],
+                                  "color": "#c7dfed"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 127
+                                    }
+                                  ],
+                                  "color": "#c7dfed"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 159
+                                    }
+                                  ],
+                                  "color": "#c4ddec"
                                 }
                               },
                               {
@@ -1049,7 +972,7 @@
                                       "auth_seq_id": 135
                                     }
                                   ],
-                                  "color": "#bad7e9"
+                                  "color": "#c3dcec"
                                 }
                               },
                               {
@@ -1057,10 +980,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 21
+                                      "auth_seq_id": 204
                                     }
                                   ],
-                                  "color": "#b9d7e9"
+                                  "color": "#c3dcec"
                                 }
                               },
                               {
@@ -1068,10 +991,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 147
+                                      "auth_seq_id": 164
                                     }
                                   ],
-                                  "color": "#b8d6e8"
+                                  "color": "#c1dbeb"
                                 }
                               },
                               {
@@ -1079,10 +1002,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 122
+                                      "auth_seq_id": 148
                                     }
                                   ],
-                                  "color": "#b2d3e7"
+                                  "color": "#c0dbeb"
                                 }
                               },
                               {
@@ -1090,10 +1013,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 48
+                                      "auth_seq_id": 178
                                     }
                                   ],
-                                  "color": "#b2d3e6"
+                                  "color": "#bedaea"
                                 }
                               },
                               {
@@ -1101,87 +1024,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 23
+                                      "auth_seq_id": 117
                                     }
                                   ],
-                                  "color": "#b0d1e6"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 203
-                                    }
-                                  ],
-                                  "color": "#aed1e5"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 125
-                                    }
-                                  ],
-                                  "color": "#accfe5"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 113
-                                    }
-                                  ],
-                                  "color": "#accfe4"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 60
-                                    }
-                                  ],
-                                  "color": "#a8cde3"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 120
-                                    }
-                                  ],
-                                  "color": "#a7cce3"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 169
-                                    }
-                                  ],
-                                  "color": "#a7cce3"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 236
-                                    }
-                                  ],
-                                  "color": "#a5cbe2"
+                                  "color": "#bdd9ea"
                                 }
                               },
                               {
@@ -1192,7 +1038,7 @@
                                       "auth_seq_id": 132
                                     }
                                   ],
-                                  "color": "#a5cbe2"
+                                  "color": "#bad7e9"
                                 }
                               },
                               {
@@ -1200,10 +1046,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 62
+                                      "auth_seq_id": 245
                                     }
                                   ],
-                                  "color": "#a4cbe2"
+                                  "color": "#b8d6e8"
                                 }
                               },
                               {
@@ -1211,10 +1057,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 239
+                                      "auth_seq_id": 25
                                     }
                                   ],
-                                  "color": "#a3cae2"
+                                  "color": "#b8d6e8"
                                 }
                               },
                               {
@@ -1222,10 +1068,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 116
+                                      "auth_seq_id": 21
                                     }
                                   ],
-                                  "color": "#a2cae1"
+                                  "color": "#b8d6e8"
                                 }
                               },
                               {
@@ -1233,10 +1079,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 88
+                                      "auth_seq_id": 125
                                     }
                                   ],
-                                  "color": "#a2cae1"
+                                  "color": "#b7d5e8"
                                 }
                               },
                               {
@@ -1244,10 +1090,76 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 149
+                                      "auth_seq_id": 203
                                     }
                                   ],
-                                  "color": "#a1c9e1"
+                                  "color": "#b5d4e7"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 169
+                                    }
+                                  ],
+                                  "color": "#b4d4e7"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 23
+                                    }
+                                  ],
+                                  "color": "#b2d3e6"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 122
+                                    }
+                                  ],
+                                  "color": "#b1d2e6"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 147
+                                    }
+                                  ],
+                                  "color": "#b0d2e6"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 113
+                                    }
+                                  ],
+                                  "color": "#b0d1e6"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 48
+                                    }
+                                  ],
+                                  "color": "#aed0e5"
                                 }
                               },
                               {
@@ -1258,40 +1170,7 @@
                                       "auth_seq_id": 221
                                     }
                                   ],
-                                  "color": "#9dc6e0"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 224
-                                    }
-                                  ],
-                                  "color": "#9cc6e0"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 202
-                                    }
-                                  ],
-                                  "color": "#9cc6df"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 165
-                                    }
-                                  ],
-                                  "color": "#9bc6df"
+                                  "color": "#add0e5"
                                 }
                               },
                               {
@@ -1302,51 +1181,7 @@
                                       "auth_seq_id": 130
                                     }
                                   ],
-                                  "color": "#9bc6df"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 26
-                                    }
-                                  ],
-                                  "color": "#9ac5df"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 150
-                                    }
-                                  ],
-                                  "color": "#9ac5df"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 119
-                                    }
-                                  ],
-                                  "color": "#98c4de"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 240
-                                    }
-                                  ],
-                                  "color": "#98c4de"
+                                  "color": "#abcfe4"
                                 }
                               },
                               {
@@ -1357,7 +1192,7 @@
                                       "auth_seq_id": 185
                                     }
                                   ],
-                                  "color": "#97c3de"
+                                  "color": "#abcee4"
                                 }
                               },
                               {
@@ -1365,10 +1200,76 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 50
+                                      "auth_seq_id": 239
                                     }
                                   ],
-                                  "color": "#96c3de"
+                                  "color": "#aacee4"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 62
+                                    }
+                                  ],
+                                  "color": "#aacee4"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 224
+                                    }
+                                  ],
+                                  "color": "#aacee4"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 120
+                                    }
+                                  ],
+                                  "color": "#a9cde3"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 60
+                                    }
+                                  ],
+                                  "color": "#a6cce3"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 202
+                                    }
+                                  ],
+                                  "color": "#a6cce3"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 149
+                                    }
+                                  ],
+                                  "color": "#a5cce2"
                                 }
                               },
                               {
@@ -1379,7 +1280,40 @@
                                       "auth_seq_id": 112
                                     }
                                   ],
-                                  "color": "#93c1dd"
+                                  "color": "#a5cbe2"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 88
+                                    }
+                                  ],
+                                  "color": "#a4cbe2"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 236
+                                    }
+                                  ],
+                                  "color": "#a2cae1"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 165
+                                    }
+                                  ],
+                                  "color": "#a2cae1"
                                 }
                               },
                               {
@@ -1390,7 +1324,40 @@
                                       "auth_seq_id": 186
                                     }
                                   ],
-                                  "color": "#93c1dc"
+                                  "color": "#a1c9e1"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 150
+                                    }
+                                  ],
+                                  "color": "#a1c9e1"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 240
+                                    }
+                                  ],
+                                  "color": "#9cc6e0"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 116
+                                    }
+                                  ],
+                                  "color": "#9cc6df"
                                 }
                               },
                               {
@@ -1401,7 +1368,40 @@
                                       "auth_seq_id": 167
                                     }
                                   ],
-                                  "color": "#8cbdda"
+                                  "color": "#9cc6df"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 119
+                                    }
+                                  ],
+                                  "color": "#9cc6df"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 26
+                                    }
+                                  ],
+                                  "color": "#9bc5df"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 50
+                                    }
+                                  ],
+                                  "color": "#97c3de"
                                 }
                               },
                               {
@@ -1412,62 +1412,7 @@
                                       "auth_seq_id": 171
                                     }
                                   ],
-                                  "color": "#8abcda"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 61
-                                    }
-                                  ],
-                                  "color": "#81b7d7"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 24
-                                    }
-                                  ],
-                                  "color": "#80b6d7"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 107
-                                    }
-                                  ],
-                                  "color": "#7cb4d5"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 109
-                                    }
-                                  ],
-                                  "color": "#7cb4d5"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 111
-                                    }
-                                  ],
-                                  "color": "#77b1d4"
+                                  "color": "#96c3dd"
                                 }
                               },
                               {
@@ -1478,7 +1423,7 @@
                                       "auth_seq_id": 223
                                     }
                                   ],
-                                  "color": "#72aed2"
+                                  "color": "#8bbcda"
                                 }
                               },
                               {
@@ -1486,10 +1431,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 166
+                                      "auth_seq_id": 109
                                     }
                                   ],
-                                  "color": "#6facd1"
+                                  "color": "#8abcda"
                                 }
                               },
                               {
@@ -1497,10 +1442,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 244
+                                      "auth_seq_id": 24
                                     }
                                   ],
-                                  "color": "#6facd1"
+                                  "color": "#89bbd9"
                                 }
                               },
                               {
@@ -1508,10 +1453,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 49
+                                      "auth_seq_id": 61
                                     }
                                   ],
-                                  "color": "#6eabd1"
+                                  "color": "#84b8d8"
                                 }
                               },
                               {
@@ -1522,7 +1467,7 @@
                                       "auth_seq_id": 243
                                     }
                                   ],
-                                  "color": "#6dabd0"
+                                  "color": "#84b8d8"
                                 }
                               },
                               {
@@ -1533,7 +1478,7 @@
                                       "auth_seq_id": 222
                                     }
                                   ],
-                                  "color": "#6caad0"
+                                  "color": "#81b6d7"
                                 }
                               },
                               {
@@ -1541,21 +1486,10 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 84
+                                      "auth_seq_id": 107
                                     }
                                   ],
-                                  "color": "#67a8cf"
-                                }
-                              },
-                              {
-                                "kind": "color",
-                                "params": {
-                                  "selector": [
-                                    {
-                                      "auth_seq_id": 170
-                                    }
-                                  ],
-                                  "color": "#5ba1cb"
+                                  "color": "#7eb5d6"
                                 }
                               },
                               {
@@ -1566,7 +1500,51 @@
                                       "auth_seq_id": 85
                                     }
                                   ],
-                                  "color": "#579fc9"
+                                  "color": "#7db4d6"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 166
+                                    }
+                                  ],
+                                  "color": "#7cb4d5"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 170
+                                    }
+                                  ],
+                                  "color": "#7bb3d5"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 244
+                                    }
+                                  ],
+                                  "color": "#79b2d4"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 49
+                                    }
+                                  ],
+                                  "color": "#78b1d4"
                                 }
                               },
                               {
@@ -1577,7 +1555,7 @@
                                       "auth_seq_id": 110
                                     }
                                   ],
-                                  "color": "#4e99c6"
+                                  "color": "#72aed2"
                                 }
                               },
                               {
@@ -1585,10 +1563,21 @@
                                 "params": {
                                   "selector": [
                                     {
-                                      "auth_seq_id": 87
+                                      "auth_seq_id": 111
                                     }
                                   ],
-                                  "color": "#4896c5"
+                                  "color": "#67a8cf"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 84
+                                    }
+                                  ],
+                                  "color": "#559dc9"
                                 }
                               },
                               {
@@ -1597,6 +1586,17 @@
                                   "selector": [
                                     {
                                       "auth_seq_id": 86
+                                    }
+                                  ],
+                                  "color": "#4795c4"
+                                }
+                              },
+                              {
+                                "kind": "color",
+                                "params": {
+                                  "selector": [
+                                    {
+                                      "auth_seq_id": 87
                                     }
                                   ],
                                   "color": "#4393c3"
@@ -1616,7 +1616,7 @@
       },
       "metadata": {
         "title": "WHISCY scores",
-        "description": "Surface residues colored by their WHISCY score, from blue (-0.409) to white (0) to red (0.198); residues without a score in grey.\n\nClick **Next** for the HADDOCK residues (score ≥ 0.18, then top 10): active in red, passive in green.",
+        "description": "Surface residues colored by their WHISCY score, from blue (-0.541) to white (0) to red (0.249); residues without a score in grey.\n\nClick **Next** for the HADDOCK residues (score ≥ 0.18, then top 10): active in red, passive in green.",
         "description_format": "markdown",
         "key": "scores",
         "linger_duration_ms": 1000
@@ -1673,6 +1673,12 @@
                                   "selector": [
                                     {
                                       "auth_seq_id": 39
+                                    },
+                                    {
+                                      "auth_seq_id": 41
+                                    },
+                                    {
+                                      "auth_seq_id": 73
                                     }
                                   ],
                                   "color": "red"
@@ -1692,7 +1698,34 @@
                                       "auth_seq_id": 40
                                     },
                                     {
-                                      "auth_seq_id": 41
+                                      "auth_seq_id": 60
+                                    },
+                                    {
+                                      "auth_seq_id": 66
+                                    },
+                                    {
+                                      "auth_seq_id": 70
+                                    },
+                                    {
+                                      "auth_seq_id": 72
+                                    },
+                                    {
+                                      "auth_seq_id": 74
+                                    },
+                                    {
+                                      "auth_seq_id": 75
+                                    },
+                                    {
+                                      "auth_seq_id": 152
+                                    },
+                                    {
+                                      "auth_seq_id": 153
+                                    },
+                                    {
+                                      "auth_seq_id": 154
+                                    },
+                                    {
+                                      "auth_seq_id": 193
                                     }
                                   ],
                                   "color": "green"
@@ -1712,7 +1745,7 @@
       },
       "metadata": {
         "title": "HADDOCK residues (score ≥ 0.18)",
-        "description": "Active residues (1) in red, passive residues (4) in green.\n\nClick **Prev** for the WHISCY scores, **Next** for the HADDOCK residues (top 10).",
+        "description": "Active residues (3) in red, passive residues (13) in green.\n\nClick **Prev** for the WHISCY scores, **Next** for the HADDOCK residues (top 10).",
         "description_format": "markdown",
         "key": "haddock1",
         "linger_duration_ms": 1000
@@ -1783,7 +1816,7 @@
                                       "auth_seq_id": 73
                                     },
                                     {
-                                      "auth_seq_id": 75
+                                      "auth_seq_id": 78
                                     },
                                     {
                                       "auth_seq_id": 82
@@ -1836,10 +1869,16 @@
                                       "auth_seq_id": 74
                                     },
                                     {
+                                      "auth_seq_id": 75
+                                    },
+                                    {
                                       "auth_seq_id": 76
                                     },
                                     {
                                       "auth_seq_id": 77
+                                    },
+                                    {
+                                      "auth_seq_id": 79
                                     },
                                     {
                                       "auth_seq_id": 80
@@ -1910,7 +1949,7 @@
       },
       "metadata": {
         "title": "HADDOCK residues (top 10)",
-        "description": "Active residues (10) in red, passive residues (29) in green.\n\nClick **Prev** for the HADDOCK residues (score ≥ 0.18).",
+        "description": "Active residues (10) in red, passive residues (31) in green.\n\nClick **Prev** for the HADDOCK residues (score ≥ 0.18).",
         "description_format": "markdown",
         "key": "haddock2",
         "linger_duration_ms": 1000

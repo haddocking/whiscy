@@ -40,7 +40,7 @@ of:
 ```text
 $ whiscy_setup 1ppe.pdb E
 
-cli_setup:100 INFO - WHISCY 1.6.0: whiscy_setup 1ppe.pdb E
+cli_setup:100 INFO - WHISCY 1.7.0: whiscy_setup 1ppe.pdb E
 cli_setup:153 INFO - PDB structure with chain E saved to 1ppe_E.pdb
 cli_setup:160 INFO - Atom accessibility calculated to 1ppe_E.rsa
 cli_setup:164 INFO - Surface and buried residues calculated
@@ -83,7 +83,7 @@ a new search can give other homologs than the ones in
 ```text
 $ whiscy_setup 1ppe.pdb E --hssp 1ppe
 
-cli_setup:100 INFO - WHISCY 1.6.0: whiscy_setup 1ppe.pdb E --hssp 1ppe
+cli_setup:100 INFO - WHISCY 1.7.0: whiscy_setup 1ppe.pdb E --hssp 1ppe
 cli_setup:153 INFO - PDB structure with chain E saved to 1ppe_E.pdb
 cli_setup:160 INFO - Atom accessibility calculated to 1ppe_E.rsa
 cli_setup:164 INFO - Surface and buried residues calculated
@@ -139,7 +139,7 @@ WHISCY needs four input files (generated before):
 
 ```text
 $ whiscy 1ppe_E.sur 1ppe_E.conv 1ppe_E.phylseq 1ppe_E.out -o 1ppe_E.cons
-  whiscy [INFO] WHISCY 1.6.0: whiscy 1ppe_E.sur 1ppe_E.conv 1ppe_E.phylseq 1ppe_E.out -o 1ppe_E.cons
+  whiscy [INFO] WHISCY 1.7.0: whiscy 1ppe_E.sur 1ppe_E.conv 1ppe_E.phylseq 1ppe_E.out -o 1ppe_E.cons
   whiscy [INFO] Parsing surface list...
   whiscy [INFO] Loading conversion table...
   whiscy [INFO] Converting...
@@ -159,11 +159,11 @@ them by adding the interface propensities and smoothing the surface.
 
 ```text
 $ head -5 1ppe_E.cons
-0.28571  N245
-0.28489  S214
-0.28370  S195
-0.26034  Q192
-0.25988  I176
+0.35450  S214
+0.35331  S195
+0.35233  N245
+0.33330  Q192
+0.32871  T177
 ```
 
 The same command on the residues of low accessibility (`.lac`) gives their
@@ -178,7 +178,7 @@ whiscy 1ppe_E.lac 1ppe_E.conv 1ppe_E.phylseq 1ppe_E.out -o 1ppe_E.lcons
 ```text
 $ whiscy_consadjust 1ppe_E.cons -o 1ppe_E.acons
 
-consadjust [INFO] WHISCY 1.6.0: whiscy_consadjust 1ppe_E.cons -o 1ppe_E.acons
+consadjust [INFO] WHISCY 1.7.0: whiscy_consadjust 1ppe_E.cons -o 1ppe_E.acons
 consadjust [INFO] Reading input files
 consadjust [INFO] Subtracting average value...
 consadjust [INFO] Sorting scores...
@@ -190,7 +190,7 @@ consadjust [INFO] Writing scores...
 ```text
 $ whiscy_resdist 1ppe_E.pdb 1ppe_E.conv 1ppe_E.rd
 
-residue_distance [INFO] WHISCY 1.6.0: whiscy_resdist 1ppe_E.pdb 1ppe_E.conv 1ppe_E.rd
+residue_distance [INFO] WHISCY 1.7.0: whiscy_resdist 1ppe_E.pdb 1ppe_E.conv 1ppe_E.rd
 residue_distance [INFO] Reading conversion table
 residue_distance [INFO] Reading PDB structure from 1ppe_E.pdb
 residue_distance [INFO] Residue distances written to 1ppe_E.rd
@@ -199,7 +199,7 @@ residue_distance [INFO] Residue distances written to 1ppe_E.rd
 ```text
 $ whiscy_parasmooth 1ppe_E.acons 1ppe_E.lcons 1ppe_E.rd -o 1ppe_E.pscons
 
-parasmooth [INFO] WHISCY 1.6.0: whiscy_parasmooth 1ppe_E.acons 1ppe_E.lcons 1ppe_E.rd -o 1ppe_E.pscons
+parasmooth [INFO] WHISCY 1.7.0: whiscy_parasmooth 1ppe_E.acons 1ppe_E.lcons 1ppe_E.rd -o 1ppe_E.pscons
 parasmooth [INFO] Reading input files
 parasmooth [INFO] Calculating parameter smoothing
 parasmooth [INFO] Result written to 1ppe_E.pscons
@@ -210,16 +210,16 @@ examples (left: homolog search, right: HSSP file):
 
 ```text
 $ head 1ppe_E.pscons
- 0.19753   Y39         0.31595   Y39
- 0.17385   F41         0.31046   H57
- 0.16250   I73         0.24401   C191
- 0.12739   C191        0.23303   Y94
- 0.12673   H40         0.23289   I73
- 0.12072   Y94         0.21471   F41
- 0.10342   H57         0.20514   S195
- 0.09771   V75         0.19676   G193
- 0.09197   Q192        0.18962   Q192
- 0.08481   F82         0.17610   S214
+ 0.24895   Y39         0.31663   Y39
+ 0.21628   F41         0.31380   H57
+ 0.20220   I73         0.24504   C191
+ 0.16881   Y94         0.23523   Y94
+ 0.15957   C191        0.23389   I73
+ 0.15839   H40         0.21663   F41
+ 0.14767   G78         0.20777   S195
+ 0.14242   H57         0.19925   G193
+ 0.11653   Q192        0.19042   Q192
+ 0.10343   F82         0.17814   S214
 ```
 
 Both put the inhibitor-binding site of trypsin at the top (Y39-F41, the
@@ -232,7 +232,7 @@ You can visualize the predictions in the input structure using `whiscy_bfactor`,
 ```text
 $ whiscy_bfactor 1ppe_E.pdb 1ppe_E_whiscy.pdb 1ppe_E.pscons
 
-whiscy_bfactor [INFO] WHISCY 1.6.0: whiscy_bfactor 1ppe_E.pdb 1ppe_E_whiscy.pdb 1ppe_E.pscons
+whiscy_bfactor [INFO] WHISCY 1.7.0: whiscy_bfactor 1ppe_E.pdb 1ppe_E_whiscy.pdb 1ppe_E.pscons
 whiscy_bfactor [INFO] 1ppe_E_whiscy.pdb PDB file with WHISCY scores in B-factor column has been created
 ```
 
@@ -255,7 +255,7 @@ B-factors of 100 for active, -100 for passive and 0 for the other residues.
 ```text
 $ whiscy_haddock 1ppe_E.pdb 1ppe_E.pscons --surface_list 1ppe_E.sur
 
-whiscy_haddock [INFO] WHISCY 1.6.0: whiscy_haddock 1ppe_E.pdb 1ppe_E.pscons --surface_list 1ppe_E.sur
+whiscy_haddock [INFO] WHISCY 1.7.0: whiscy_haddock 1ppe_E.pdb 1ppe_E.pscons --surface_list 1ppe_E.sur
 whiscy_haddock [INFO] Report written to /path/to/report.html
 ```
 
@@ -263,7 +263,7 @@ In the examples, the active residues are:
 
 | Example | Score ≥ 0.18 | Top 10 |
 | --- | --- | --- |
-| [Homolog search](example/colabfold/report.html) | 39 | 39, 40, 41, 57, 73, 75, 82, 94, 191, 192 |
+| [Homolog search](example/colabfold/report.html) | 39, 41, 73 | 39, 40, 41, 57, 73, 78, 82, 94, 191, 192 |
 | [HSSP file](example/hssp/report.html) | 39, 41, 57, 73, 94, 191, 192, 193, 195 | the same and 214 |
 
 It also writes `report.html` and `state.mvsj` (the MolViewSpec state of the

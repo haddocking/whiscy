@@ -12,10 +12,10 @@ Protdist). Each release is published at `ghcr.io/haddocking/whiscy:<tag>`,
 e.g.:
 
 ```bash
-docker pull ghcr.io/haddocking/whiscy:v1.6.0
+docker pull ghcr.io/haddocking/whiscy:v1.7.0
 docker run --rm -v "$PWD":/data -w /data \
   -e WHISCY_EBI_EMAIL=your.name@example.org \
-  ghcr.io/haddocking/whiscy:v1.6.0 whiscy_setup 1ppe.pdb E
+  ghcr.io/haddocking/whiscy:v1.7.0 whiscy_setup 1ppe.pdb E
 ```
 
 The current directory is mounted as `/data`, where the commands read and
