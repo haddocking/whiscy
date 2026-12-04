@@ -6,6 +6,10 @@ Releases are tagged in git and published as Docker images at
 
 ## [v1.7.0] - 2026-12-04
 
+- Fix `whiscy_consadjust` stopping with an IndexError or giving wrong scores
+  in edge cases of the z-table lookup; it now matches the original C code
+  (#79, closes #78)
+
 - Report: a score cutoff slider that updates the cutoff selection live
   (residue lists, table, 3D view), and a plot of the scores along the
   sequence (#75)
