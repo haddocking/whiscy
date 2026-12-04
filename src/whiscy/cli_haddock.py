@@ -82,20 +82,28 @@ def residue_id(residue):
     return code and "{}{}".format(code, residue.get_id()[1])
 
 
-def haddock_residues(structure, active_residues, surface):
-    """Return the ids of the active and passive residues for HADDOCK."""
-    # Passive: surface residues with an atom within PASSIVE_DISTANCE of the CA
-    # of an active residue, and not active themselves
+def surface_neighbors(structure, residues, surface):
+    """Return, per residue id, the ids of the surface residues with an atom
+    within PASSIVE_DISTANCE of its CA (none if it has no CA)."""
     atoms = Bio.PDB.Selection.unfold_entities(structure, "A")
     neighbor_search = Bio.PDB.NeighborSearch(atoms)
-    active_ids = {residue_id(r) for r in active_residues}
-    passive_ids = set()
-    for active in active_residues:
-        center = active["CA"].coord
-        for passive in neighbor_search.search(center, PASSIVE_DISTANCE, level="R"):
-            if passive.get_id()[1] in surface:
-                passive_ids.add(residue_id(passive))
-    return active_ids, passive_ids - active_ids - {None}
+    neighbors = {}
+    for residue in residues:
+        found = []
+        if "CA" in residue:
+            center = residue["CA"].coord
+            found = neighbor_search.search(center, PASSIVE_DISTANCE, level="R")
+        ids = {residue_id(r) for r in found if r.get_id()[1] in surface}
+        neighbors[residue_id(residue)] = ids - {None}
+    return neighbors
+
+
+def haddock_residues(active_ids, neighbors):
+    """Return the ids of the active and passive residues for HADDOCK."""
+    # Passive: surface neighbors of an active residue, not active themselves
+    active_ids = set(active_ids)
+    passive_ids = set().union(*(neighbors[res_id] for res_id in active_ids))
+    return active_ids, passive_ids - active_ids
 
 
 def ids_to_numbers(residue_ids):
@@ -170,14 +178,15 @@ def main():
     structure = pdb_parser.get_structure(input_pdb_file_name, input_pdb_file_name)
     scored = [r for r in structure.get_residues() if residue_id(r) in scores]
 
-    # Active residues: by score cutoff, and the TOP_N best-scored residues
-    active_residues = [r for r in scored if scores[residue_id(r)] >= ACTIVE_CUTOFF]
-    top_residues = sorted(scored, key=lambda r: -scores[residue_id(r)])[:TOP_N]
+    neighbors = surface_neighbors(structure, scored, surface)
 
-    active_residue_ids, passive_residue_ids = haddock_residues(
-        structure, active_residues, surface
-    )
-    top_active_ids, top_passive_ids = haddock_residues(structure, top_residues, surface)
+    # Active residues: by score cutoff, and the TOP_N best-scored residues
+    scored_ids = [residue_id(r) for r in scored]
+    active_ids = [res_id for res_id in scored_ids if scores[res_id] >= ACTIVE_CUTOFF]
+    top_ids = sorted(scored_ids, key=lambda res_id: -scores[res_id])[:TOP_N]
+
+    active_residue_ids, passive_residue_ids = haddock_residues(active_ids, neighbors)
+    top_active_ids, top_passive_ids = haddock_residues(top_ids, neighbors)
 
     write_haddock_pdb(
         input_pdb_file_name,
@@ -232,7 +241,16 @@ def main():
             ),
         }
         fname = generate_report(
-            "haddock-cutoff.pdb", files, scores, options, selections
+            "haddock-cutoff.pdb",
+            files,
+            scores,
+            options,
+            selections,
+            cutoff=ACTIVE_CUTOFF,
+            neighbors={
+                int(res_id[1:]): ids_to_numbers(ids)
+                for res_id, ids in neighbors.items()
+            },
         )
         logger.info("Report written to {}".format(os.path.relpath(fname)))
         logger.info(
