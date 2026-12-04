@@ -85,7 +85,12 @@ The results page shows the WHISCY report (`report.html`):
   blue (lowest) to white (0) to red (highest), and, with **Next**, the HADDOCK
   residues of each selection (score cutoff, then top 10), active in red and
   passive in green;
+- a **score cutoff** slider: moving it updates the score cutoff selection
+  live (its residue lists, the plot, the table and, on release, the 3D view;
+  click **Next** to see it). The files to download stay at the 0.18 cutoff;
 - the active and passive residues for HADDOCK, for both selections;
+- a plot of the scores along the sequence, with the cutoff as a dashed line
+  and the residues above it ringed;
 - a table of the scores of all residues, which can be sorted by clicking a
   column header.
 

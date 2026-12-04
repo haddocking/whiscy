@@ -117,6 +117,19 @@ def test_report(scratch_path):
     assert 'href="3qi0_C.pdb"' in html
     # The terminal says how to view the report
     assert b"python -m http.server" in result.stdout
+    # The cutoff slider, its update code and the score plot
+    assert 'id="cutoff"' in html and "function update(" in html
+    tag = '<script id="whiscy-data" type="application/json">'
+    data = json.loads(html.split(tag)[1].split("</script>")[0])
+    assert html.count('<circle class="mark') == len(data["scores"])
+    # The slider's rule on its data gives the files at the page's cutoff
+    cutoff = float(html.split('id="cutoff"')[1].split('value="')[1].split('"')[0])
+    active = read_list(Path(scratch_path, "active.txt"))
+    neighbors = data["neighbors"]
+    passive = set().union(
+        *(neighbors[n] for n in neighbors if data["scores"][n] >= cutoff)
+    )
+    assert passive - active == read_list(Path(scratch_path, "passive.txt"))
 
 
 @pytest.mark.regression
