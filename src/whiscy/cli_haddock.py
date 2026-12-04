@@ -83,8 +83,9 @@ def residue_id(residue):
 
 
 def surface_neighbors(structure, residues, surface):
-    """Return, per residue id, the ids of the surface residues with an atom
-    within PASSIVE_DISTANCE of its CA (none if it has no CA)."""
+    """Return, per residue id, the ids of its surface neighbors."""
+    # Surface residues with an atom within PASSIVE_DISTANCE of the CA (none
+    # for a residue without CA)
     atoms = Bio.PDB.Selection.unfold_entities(structure, "A")
     neighbor_search = Bio.PDB.NeighborSearch(atoms)
     neighbors = {}
