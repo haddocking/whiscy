@@ -2,8 +2,9 @@
 
 This page describes how well WHISCY predicts protein-protein interfaces, based
 on a benchmark using the complexes of Docking Benchmark 5 without antibodies.
-It uses the homolog search of WHISCY 1.4.0 (ColabFold MMseqs2), run in October
-2026.
+The homologs come from the search of WHISCY 1.4.0 (ColabFold MMseqs2), run in
+October 2026; the predictions were made from them with WHISCY 1.7.0, which
+fixes the scores of gappy or sparse alignments (December 2026).
 
 ## Dataset
 
@@ -46,10 +47,10 @@ mean per chain, and the chains with at least one residue selected:
 
 | Selection | P pooled | R pooled | P mean | R mean | Chains |
 | --- | --- | --- | --- | --- | --- |
-| Top 10 | 0.39 | 0.20 | 0.39 | 0.21 | 322 / 322 |
-| Top 20 | 0.34 | 0.34 | 0.34 | 0.36 | 322 / 322 |
-| Top 20% | 0.27 | 0.37 | 0.32 | 0.36 | 322 / 322 |
-| Score ≥ 0.18 | 0.35 | 0.17 | 0.41 | 0.17 | 282 / 322 |
+| Top 10 | 0.39 | 0.19 | 0.39 | 0.20 | 322 / 322 |
+| Top 20 | 0.33 | 0.33 | 0.33 | 0.35 | 322 / 322 |
+| Top 20% | 0.27 | 0.36 | 0.32 | 0.36 | 322 / 322 |
+| Score ≥ 0.18 | 0.35 | 0.17 | 0.41 | 0.17 | 284 / 322 |
 
 A random pick has a precision of 0.14. For the merged multi-chain partners
 the top-10 precision is 0.22 (random 0.09).
@@ -58,12 +59,12 @@ By category (all chains, pooled precision / recall):
 
 | Category | Chains | Top 10 | Top 20 | Score ≥ 0.18 |
 | --- | --- | --- | --- | --- |
-| EI enzyme-inhibitor | 90 | 0.44 / 0.22 | 0.37 / 0.38 | 0.40 / 0.14 |
-| ES enzyme-substrate | 34 | 0.39 / 0.23 | 0.33 / 0.39 | 0.19 / 0.28 |
-| ER enzyme-regulatory | 51 | 0.40 / 0.18 | 0.35 / 0.31 | 0.37 / 0.21 |
-| OG G-protein | 46 | 0.53 / 0.25 | 0.45 / 0.43 | 0.41 / 0.33 |
-| OR receptor | 45 | 0.21 / 0.10 | 0.22 / 0.21 | 0.12 / 0.09 |
-| OX other | 102 | 0.28 / 0.15 | 0.25 / 0.26 | 0.22 / 0.14 |
+| EI enzyme-inhibitor | 90 | 0.42 / 0.21 | 0.37 / 0.37 | 0.42 / 0.13 |
+| ES enzyme-substrate | 34 | 0.39 / 0.24 | 0.32 / 0.39 | 0.35 / 0.25 |
+| ER enzyme-regulatory | 51 | 0.39 / 0.18 | 0.34 / 0.31 | 0.37 / 0.22 |
+| OG G-protein | 46 | 0.53 / 0.25 | 0.44 / 0.42 | 0.41 / 0.32 |
+| OR receptor | 45 | 0.21 / 0.10 | 0.21 / 0.21 | 0.14 / 0.09 |
+| OX other | 102 | 0.29 / 0.15 | 0.25 / 0.25 | 0.23 / 0.14 |
 
 ### Top N and score cutoff
 
@@ -77,14 +78,14 @@ chain is 0.17.
 
 | Top N | 1 | 2 | 5 | 10 | 20 | 30 | 50 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Precision | 0.47 | 0.45 | 0.41 | 0.37 | 0.32 | 0.28 | 0.24 |
-| Recall | 0.02 | 0.05 | 0.11 | 0.19 | 0.34 | 0.45 | 0.61 |
+| Precision | 0.47 | 0.45 | 0.40 | 0.37 | 0.32 | 0.28 | 0.24 |
+| Recall | 0.02 | 0.05 | 0.11 | 0.19 | 0.33 | 0.44 | 0.61 |
 
 | Score cutoff | −0.2 | 0.0 | 0.1 | 0.18 | 0.3 | 0.4 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Precision | 0.21 | 0.28 | 0.33 | 0.38 | 0.40 | 0.40 |
-| Recall | 0.73 | 0.46 | 0.29 | 0.18 | 0.08 | 0.04 |
-| Chains with ≥ 1 selected | 100% | 100% | 96% | 89% | 62% | 35% |
+| Precision | 0.21 | 0.28 | 0.33 | 0.38 | 0.42 | 0.41 |
+| Recall | 0.73 | 0.45 | 0.28 | 0.17 | 0.06 | 0.02 |
+| Chains with ≥ 1 selected | 100% | 100% | 97% | 90% | 62% | 34% |
 
 ### ROC
 
@@ -94,7 +95,7 @@ markers are the top 10 and the 0.18 cutoff.
 ![ROC curves](benchmark/roc.png)
 
 Mean AUC: 0.65 over all chains (median 0.68), 0.66 for the single-chain
-partners. By category: EI 0.66, ES 0.70, ER 0.68, OG 0.76, OR 0.54, OX 0.60.
+partners. By category: EI 0.66, ES 0.70, ER 0.68, OG 0.75, OR 0.53, OX 0.60.
 
 ## HADDOCK restraints
 
@@ -114,29 +115,29 @@ median number of residues in the list.
 | Active residues | Median list size | Precision | Recall | Chains |
 | --- | --- | --- | --- | --- |
 | Top 1 | 7 | 0.40 | 0.13 | 368 / 368 |
-| Top 5 | 23 | 0.33 | 0.33 | 368 / 368 |
-| Top 10 | 37 | 0.28 | 0.46 | 368 / 368 |
+| Top 5 | 23 | 0.32 | 0.33 | 368 / 368 |
+| Top 10 | 36 | 0.28 | 0.46 | 368 / 368 |
 | Top 20 | 56 | 0.24 | 0.60 | 368 / 368 |
-| Score ≥ 0.1 | 51 | 0.25 | 0.51 | 355 / 368 |
-| Score ≥ 0.18 | 32 | 0.30 | 0.36 | 328 / 368 |
-| Score ≥ 0.3 | 9 | 0.33 | 0.18 | 227 / 368 |
+| Score ≥ 0.1 | 50 | 0.25 | 0.50 | 356 / 368 |
+| Score ≥ 0.18 | 32 | 0.30 | 0.35 | 330 / 368 |
+| Score ≥ 0.3 | 9 | 0.34 | 0.16 | 227 / 368 |
 
 ## Findings
 
 - **Ranking works:** for single-chain partners, the top 10 residues have a
   precision of 0.39, against 0.14 for a random pick. The best-scored 1 to 5
-  residues are the most precise (0.41–0.47).
+  residues are the most precise (0.40–0.47).
 - **Results depend on the type of complex:** G-proteins and
-  enzyme-inhibitor complexes score best (top-10 precision 0.53 and 0.44),
-  receptors and other complexes worst (0.21 and 0.28). For receptors the
-  0.18 cutoff is no better than random.
+  enzyme-inhibitor complexes score best (top-10 precision 0.53 and 0.42),
+  receptors and other complexes worst (0.21 and 0.29). For receptors the
+  0.18 cutoff is hardly better than random (precision 0.14, random 0.13).
 - **Top 10 or score cutoff:** per chain, the 0.18 cutoff (precision 0.38,
-  recall 0.18) performs like the top 10 (0.37 and 0.19), but 11% of the
+  recall 0.17) performs like the top 10 (0.37 and 0.19), but 10% of the
   chains get no active residue at 0.18, and the number of active residues
-  varies from 0 to 55 per chain (median 7). As HADDOCK restraints, the top
-  10 gives a list of 37 residues (precision 0.28, recall 0.46) and
-  restraints for every chain; the 0.18 cutoff gives 32 residues (0.30 and
-  0.36). WHISCY therefore gives both selections.
+  of a single-chain partner varies from 0 to 55 (median 7). As HADDOCK
+  restraints, the top 10 gives a list of 36 residues (precision 0.28, recall
+  0.46) and restraints for every chain; the 0.18 cutoff gives 32 residues
+  (0.30 and 0.35). WHISCY therefore gives both selections.
 - **Submit single chains:** merged multi-chain partners are poorly predicted
   (top-10 precision 0.22), since each homolog covers only part of the merged
   sequence.
