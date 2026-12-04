@@ -4,7 +4,7 @@ All notable changes to WHISCY, one line per pull request, newest first.
 Releases are tagged in git and published as Docker images at
 `ghcr.io/haddocking/whiscy:<tag>`.
 
-## Unreleased
+## [v1.7.0] - 2026-12-04
 
 - Report: a score cutoff slider that updates the cutoff selection live
   (residue lists, table, 3D view), and a plot of the scores along the
